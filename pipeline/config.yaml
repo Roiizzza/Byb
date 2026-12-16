@@ -1,0 +1,107 @@
+# Zentrale Konfiguration der Asset-Fabrik.
+nvidia:
+  chat_base_url: https://integrate.api.nvidia.com/v1
+  # Pro Aufgabe eine Liste: das erste erreichbare Modell wird genutzt, die naechsten sind Fallbacks.
+  models:
+    ideas:  [nvidia/nemotron-3-ultra-550b-a55b, moonshotai/kimi-k3.1-pro]
+    mesh:   [moonshotai/kimi-k3.1-pro, nvidia/nemotron-3-ultra-550b-a55b]
+    review: [nvidia/nemotron-3.5-super-vl-120b-a12b, moonshotai/kimi-k3.1-pro]   # Vision: bekommt das Vorschaubild
+    # Vision-Modellierer: sieht das Konzeptbild bzw. Referenz + eigenes Modell und schreibt/verbessert das Blender-Skript
+    vision_mesh: [nvidia/nemotron-3.5-super-vl-120b-a12b]
+  image_base_url: https://ai.api.nvidia.com/v1/genai
+  # Reihenfolge = Praeferenz. Das erste Modell, das mit deinem Key antwortet, wird genutzt.
+  # Nicht erreichbare Modelle (404 "Function not found") werden pro Lauf uebersprungen.
+  image_models:
+    # FLUX.1-schnell/-dev wurden von NVIDIA abgeschaltet (HTTP 410, Stand Dez. 2026).
+    # send_seed: false -> der gehostete klein-Endpoint lehnt "seed" ab (HTTP 422), obwohl die Doku es nennt.
+    - id: black-forest-labs/flux.2-klein-4b
+      send_seed: false
+      extra: { steps: 4 }
+  image_size: 1024            # klein unterstuetzt nur 1024x1024; wird danach herunterskaliert
+  rpm_per_process: 10         # 3 parallele Jobs * 10 = 30 < 40 RPM Free-Limit
+  max_calls_per_process: 150  # harte Obergrenze pro Prozess (Schutz vor Endlosschleifen)
+  chat_max_tokens: 12000
+  chat_temperature: 0.7
+
+trellis:
+  # Text-zu-3D mit Microsoft TRELLIS (gehostet bei NVIDIA) ist der HAUPTWEG. Bild-zu-3D ist im kostenlosen
+  # Preview-Endpoint nicht moeglich (nur 4 vordefinierte Beispielbilder, laut NVIDIA-Doku), Prompt max. 77 Zeichen.
+  # Qualitaet kommt aus: Prompts, die eine Vision-KI aus dem Konzeptbild ableitet (Form, Material, Farbe),
+  # mehreren Kandidaten (andere Prompts/Seeds/CFG), Auswahl durch die Pruefer-KI und Prompt-Korrektur.
+  enabled: true
+  url: https://ai.api.nvidia.com/v1/genai/microsoft/trellis
+  status_url: https://api.nvcf.nvidia.com/v2/nvcf/pexec/status
+  mode: text
+  extra: { slat_cfg_scale: 4, ss_cfg_scale: 7.5, slat_sampling_steps: 35, ss_sampling_steps: 35 }   # Steps 10-50, CFG <= 10
+  sweep:                      # Kandidat i nutzt Prompt-Variante i und diese Parameter (Streuung fuer Auswahl)
+    - {}
+    - { ss_cfg_scale: 9, slat_cfg_scale: 5 }
+    - { ss_cfg_scale: 6, slat_cfg_scale: 3 }
+  candidates: 3               # TRELLIS-Varianten im ersten Durchlauf; die Pruefer-KI waehlt die beste
+  correction_candidates: 2    # Varianten nach der Prompt-Korrektur
+  timeout_s: 180              # Lesezeitlimit pro Anfrage (haengende Verbindungen nicht ewig halten)
+  retry_window_min: 12        # so lange wird ein Aufruf bei 500er-Fehlern/Timeouts immer wieder versucht
+  script_fallback: false      # true: bei Ausfall/schlechtem Ergebnis zusaetzlich per Blender-Skript bauen
+  min_score: 5                # Mindest-Review-Score fuer TRELLIS-Ergebnisse
+  target_tris: 10000          # Ziel nach dem automatischen Vereinfachen (Decimate)
+  texture_max: 1024
+
+fallback:
+  # Wird nur genutzt, wenn OPENROUTER_API_KEY als Secret gesetzt ist.
+  openrouter_url: https://openrouter.ai/api/v1
+  openrouter_model: nvidia/nemotron-3-ultra-550b-a55b:free
+
+ideas:
+  per_run: 6
+  max_queue: 30               # keine neuen Ideen, wenn schon so viele warten
+  categories:
+    - props
+    - furniture
+    - weapons
+    - tools
+    - containers
+    - nature
+    - architecture
+    - vehicles
+    - sci-fi
+    - food
+    - decoration
+    - characters-accessories
+  styles:
+    - low-poly stylized
+    - hand-painted fantasy
+    - sci-fi hard surface
+    - cartoon chunky
+    - post-apocalyptic
+    - medieval
+    - cute pastel
+    - retro arcade
+
+review:
+  enabled: true               # Vision-Modell prueft jedes Asset aus 4 Ansichten
+  passes: 2                   # zwei Pruefdurchlaeufe: pruefen -> Korrektur an die zustaendige KI -> neu bauen -> erneut pruefen
+  skip_above: 9               # Score >= 9 ohne Beanstandungen: keine Korrektur noetig
+  accept_score: 5             # Mindest-Score des besten Durchlaufs (Skript-Weg); darunter gilt der Weg als gescheitert
+  draft_below: 6              # Score unter diesem Wert: Asset wird als 'Entwurf' markiert (Website-Badge)
+  vision_candidates: true     # zweite Modellier-KI mit Bildsicht baut parallel eine Version; die bessere gewinnt (auch bei Korrekturen)
+  describe_concept: true      # Vision-KI analysiert das Konzeptbild (Teile, Proportionen, Farben); Analyse geht an Modellier- und Pruefer-KI
+  examples: 2                 # so viele bestbewertete Skripte bestehender Assets (gleiche Kategorie bevorzugt) als Vorbild in den Prompt
+
+build:
+  max_per_run: 8              # Matrix-Groesse pro Build-Lauf
+  max_parallel: 3
+  mesh_attempts: 3            # Versuche, das Blender-Skript zu reparieren
+  queue_attempts: 3           # Versuche pro Spec ueber mehrere Laeufe
+  max_tris: 12000
+  tris_over_budget_factor: 1.6
+  texture_size: 512
+  max_glb_mb: 4
+  preview_size: 512
+  loop_idle_wait_s: 600        # ohne neues Asset (API gestoert): so lange warten, dann Loop weiterlaufen lassen
+  loop_give_up_hours: 12       # nach so vielen Stunden ohne neues Asset endet die Kette (Cron/Klick startet neu)
+  asset_budget_min: 45         # Zeitbudget pro Asset: danach keine weiteren Kandidaten/Korrekturen mehr (Job-Timeout 80 min)
+  max_assets_per_day: 192      # Schutz fuer das kostenlose Kontingent
+
+license:
+  assets: "CC0-1.0"
+  note: "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."

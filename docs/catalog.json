@@ -1,0 +1,2506 @@
+{
+  "generated": "2026-12-16T02:12:33Z",
+  "count": 47,
+  "categories": {
+    "architecture": 6,
+    "food": 6,
+    "vehicles": 5,
+    "containers": 5,
+    "weapons": 4,
+    "furniture": 4,
+    "props": 3,
+    "tools": 3,
+    "characters-accessories": 3,
+    "decoration": 3,
+    "nature": 3,
+    "sci-fi": 2
+  },
+  "license": {
+    "assets": "CC0-1.0",
+    "note": "Von KI erzeugt. Pruefe vor kommerzieller Nutzung die NVIDIA API Trial Terms."
+  },
+  "assets": [
+    {
+      "id": "cartoon-chunky-trash-can",
+      "name": "Cartoon Chunky Trash Can",
+      "category": "props",
+      "style": "cartoon chunky",
+      "description": "A bulky, rounded trash can with a flip lid, reinforced rim, and sturdy base wheels.",
+      "tags": [
+        "props",
+        "trash",
+        "can",
+        "cartoon"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.543,
+        0.702,
+        1.0
+      ],
+      "created": "2026-12-16T02:12:16Z",
+      "method": "trellis",
+      "materials": [
+        "plastic_body",
+        "metal_rim"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-trash-can/model.glb",
+        "preview": "assets/cartoon-chunky-trash-can/preview.webp",
+        "fbx": "assets/cartoon-chunky-trash-can/model.fbx",
+        "concept": "assets/cartoon-chunky-trash-can/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102660,
+        "model.fbx": 1695868
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein dunkelgrüner Mülleimer mit übergroßen grünen Rädern statt schwarzer Rollen und fehlender kleiner Deckellasche hinten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "post-apocalyptic-scrap-motorcycle",
+      "name": "Post-Apocalyptic Scrap Motorcycle",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein grob zusammengebauter Motorrad aus Schrottmetall, mit kastenförmigem Rahmen und einfachen Zylinder-Rädern.",
+      "tags": [
+        "motorcycle",
+        "scrap",
+        "postapoc"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.827,
+        2.329,
+        1.3
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "scratched_paint",
+        "rubber_tire"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-scrap-motorcycle/model.glb",
+        "preview": "assets/post-apocalyptic-scrap-motorcycle/preview.webp",
+        "fbx": "assets/post-apocalyptic-scrap-motorcycle/model.fbx",
+        "concept": "assets/post-apocalyptic-scrap-motorcycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144844,
+        "model.fbx": 2066636
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob blockiges, zu kurzes und zu hohes Motorrad-Modell, das die langgestreckte Schrott-Silhouette und viele Details der Referenz vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-water-barrel",
+      "name": "Low-Poly Stylized Water Barrel",
+      "category": "containers",
+      "style": "low-poly stylized",
+      "description": "Ein stilisierter Wasserfass aus einfachen Zylindern und Ringen, mit Deckel, Henkeln und Metallbändern.",
+      "tags": [
+        "barrel",
+        "water",
+        "lowpoly"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.677,
+        0.676,
+        0.9
+      ],
+      "created": "2026-12-16T02:03:28Z",
+      "method": "trellis",
+      "materials": [
+        "weathered_metal",
+        "rubber_seal",
+        "painted_label"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-water-barrel/model.glb",
+        "preview": "assets/low-poly-stylized-water-barrel/preview.webp",
+        "fbx": "assets/low-poly-stylized-water-barrel/model.fbx",
+        "concept": "assets/low-poly-stylized-water-barrel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1090832,
+        "model.fbx": 1735004
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrigpolydes Fass mit Deckel und Ringen, dem jedoch die seitlichen Griffe und das mittige Label fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-power-relay",
+      "name": "Sci-Fi Power Relay",
+      "category": "sci-fi",
+      "style": "low-poly stylized",
+      "description": "Ein kompakter Energieverteiler mit zentralem Mast und vier ausstrahlenden Armen, typisch für Sci-Fi-Stationen.",
+      "tags": [
+        "power",
+        "relay",
+        "station"
+      ],
+      "tris": 8756,
+      "dims": [
+        2.559,
+        1.366,
+        2.5
+      ],
+      "created": "2026-12-16T01:57:21Z",
+      "method": "trellis",
+      "materials": [
+        "dark_metal",
+        "neon_accent",
+        "rubber_base"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-power-relay/model.glb",
+        "preview": "assets/sci-fi-power-relay/preview.webp",
+        "fbx": "assets/sci-fi-power-relay/model.fbx",
+        "concept": "assets/sci-fi-power-relay/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 993420,
+        "model.fbx": 1818860
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Das Modell erahnt grob einen vertikalen Mast mit waagerechten Armen und Endkapseln, aber die Endkapseln sind zylindrisch statt achteckig, die Arme zu kurz und die Basis fehlt die geriffelten Ringe.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-tea-chest",
+      "name": "Cute Pastel Tea Chest",
+      "category": "containers",
+      "style": "cute pastel",
+      "description": "Eine kleine, quadratische Teekiste mit Scharnierdeckel, Metallbeschlägen, innenliegenden Fächern und einer zarten Blumenverzierung.",
+      "tags": [
+        "storage",
+        "tea",
+        "cute",
+        "pastel",
+        "domestic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.258,
+        0.182,
+        0.18
+      ],
+      "created": "2026-12-16T01:46:40Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "brass_hardware",
+        "fabric_lining"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-tea-chest/model.glb",
+        "preview": "assets/cute-pastel-tea-chest/preview.webp",
+        "fbx": "assets/cute-pastel-tea-chest/model.fbx",
+        "concept": "assets/cute-pastel-tea-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1144724,
+        "model.fbx": 1853468
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein geschlossener, pastellfarbener Truhen-Kubus mit goldenen Bändern und einem großen zentralen Schloss, aber ohne offenen Deckel, Blumendekor oder sichtbare Innenfächer.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-drawbridge",
+      "name": "Low-Poly Stylized Drawbridge",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "description": "Ein modulares Zugbrücken-Element mit Holzbohlen, seitlichen Seilführungen, Kettenrollen und massiven Gegengewichten für Burganlagen.",
+      "tags": [
+        "castle",
+        "bridge",
+        "modular",
+        "gate",
+        "mechanism"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.622,
+        0.714,
+        0.5
+      ],
+      "created": "2026-12-16T01:35:52Z",
+      "method": "trellis",
+      "materials": [
+        "oak_planks",
+        "iron_chain",
+        "stone_weight"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-drawbridge/model.glb",
+        "preview": "assets/low-poly-stylized-drawbridge/preview.webp",
+        "fbx": "assets/low-poly-stylized-drawbridge/model.fbx",
+        "concept": "assets/low-poly-stylized-drawbridge/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1129776,
+        "model.fbx": 1844396
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Eine niedrigpolygonale Zugbrücke mit Holzdeck, vier Pfosten und Steinstützen, aber die Ketten verlaufen nicht als durchhängende Bögen und die Steinbasis ist durchgehend statt vier einzelner Eckblöcke.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          5
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-executioner-axe",
+      "name": "Cartoon Chunky Executioner Axe",
+      "category": "weapons",
+      "style": "cartoon chunky",
+      "description": "Ein massives, überdimensioniertes Henkerbeil mit breiter Klinge, dickem Stiel, Metallbändern und einem keulenförmigen Gegengewicht.",
+      "tags": [
+        "heavy-weapon",
+        "axe",
+        "fantasy",
+        "oversized"
+      ],
+      "tris": 2807,
+      "dims": [
+        0.556,
+        0.138,
+        1.4
+      ],
+      "created": "2026-12-16T01:27:19Z",
+      "method": "trellis",
+      "materials": [
+        "steel_blade",
+        "wood_handle",
+        "iron_bands"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-executioner-axe/model.glb",
+        "preview": "assets/cartoon-chunky-executioner-axe/preview.webp",
+        "fbx": "assets/cartoon-chunky-executioner-axe/model.fbx",
+        "concept": "assets/cartoon-chunky-executioner-axe/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 356700,
+        "model.fbx": 1106060
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine grob gearbeitete Axt mit dreieckiger statt sichelförmiger Klinge, drei Eisenbänder ohne sichtbare Nieten und einem zu zylindrischen Griff.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "post-apocalyptic-crowbar",
+      "name": "Post-Apocalyptic Crowbar",
+      "category": "tools",
+      "style": "post-apocalyptic",
+      "description": "A rusted, heavy crowbar with a curved pry end, reinforced grip, and chipped paint.",
+      "tags": [
+        "tool",
+        "crowbar",
+        "post-apocalyptic",
+        "rust"
+      ],
+      "tris": 2612,
+      "dims": [
+        0.409,
+        0.1,
+        0.9
+      ],
+      "created": "2026-12-16T01:21:09Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "grip_tape"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-crowbar/model.glb",
+        "preview": "assets/post-apocalyptic-crowbar/preview.webp",
+        "fbx": "assets/post-apocalyptic-crowbar/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 357448,
+        "model.fbx": 1223212
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein rostiges, niedrigpolygonales Brecheisen mit gebogenem Kopf und umwickeltem Griff, gezeigt in vier Ortho-Ansichten.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "sci-fi-ion-blade",
+      "name": "Sci-Fi Ion Blade",
+      "category": "weapons",
+      "style": "sci-fi hard surface",
+      "description": "A sleek energy sword with a dark metal hilt, glowing cyan blade core, cooling vents and rubber grip.",
+      "tags": [
+        "sword",
+        "energy",
+        "sci-fi"
+      ],
+      "tris": 2644,
+      "dims": [
+        0.216,
+        0.407,
+        1.2
+      ],
+      "created": "2026-12-16T01:11:20Z",
+      "method": "trellis",
+      "materials": [
+        "hilt_metal",
+        "blade_emissive",
+        "grip_rubber"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-ion-blade/model.glb",
+        "preview": "assets/sci-fi-ion-blade/preview.webp",
+        "fbx": "assets/sci-fi-ion-blade/model.fbx",
+        "concept": "assets/sci-fi-ion-blade/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 360172,
+        "model.fbx": 1310732
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein kurzes, breites Schwert mit zu massiver Klinge und falsch geformtem Knauf, das nur grob an ein Sci-Fi-Ion-Blade erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-soda-can",
+      "name": "Retro Arcade Soda Can",
+      "category": "food",
+      "style": "retro arcade",
+      "description": "A low‑poly pixel‑style soda can with a pull tab, red label band and tiny condensation droplets.",
+      "tags": [
+        "soda",
+        "pixel",
+        "retro"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.066,
+        0.066,
+        0.12
+      ],
+      "created": "2026-12-16T00:59:30Z",
+      "method": "trellis",
+      "materials": [
+        "aluminum",
+        "label",
+        "condensation"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-soda-can/model.glb",
+        "preview": "assets/retro-arcade-soda-can/preview.webp",
+        "fbx": "assets/retro-arcade-soda-can/model.fbx",
+        "concept": "assets/retro-arcade-soda-can/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1098128,
+        "model.fbx": 1657388
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein roter Low-Poly-Zylinder mit Aluminium-Deckel und -Boden, der einer Soda-Dose ähnelt, aber Kondensation, Ringlasche, Verjüngung und Kontur fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 7,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "sci-fi-landing-pad",
+      "name": "Sci-Fi Landing Pad",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "description": "A modular landing platform with a grid surface, perimeter lights, ramp, support pylons and a central beacon.",
+      "tags": [
+        "landing-pad",
+        "platform",
+        "sci-fi"
+      ],
+      "tris": 10000,
+      "dims": [
+        5.934,
+        5.743,
+        3.0
+      ],
+      "created": "2026-12-16T00:57:39Z",
+      "method": "trellis",
+      "materials": [
+        "platform",
+        "lights",
+        "beacon_glass"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-landing-pad/model.glb",
+        "preview": "assets/sci-fi-landing-pad/preview.webp",
+        "fbx": "assets/sci-fi-landing-pad/model.fbx",
+        "concept": "assets/sci-fi-landing-pad/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1169728,
+        "model.fbx": 2145260
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein achteckiges Sci-Fi-Landing-Pad mit zentralem Turm, aber die Rampe ist als zentrale Treppe statt einseitig schräg ausgeführt und es fehlen weiße Markierungen, Nieten sowie die korrekten Beleuchtung",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-siege-mantlet",
+      "name": "Medieval Siege Mantlet",
+      "category": "vehicles",
+      "style": "medieval",
+      "description": "Ein mobiler Schutzschild auf Rädern mit Seilbindung, Sichtschlitz und Schiebgriff, gebaut aus Brettern und Eisenbeschlägen.",
+      "tags": [
+        "siege",
+        "shield",
+        "wheels",
+        "medieval",
+        "mobile-cover"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.104,
+        1.784,
+        1.5
+      ],
+      "created": "2026-12-16T00:54:37Z",
+      "method": "trellis",
+      "materials": [
+        "rough_plank",
+        "iron_fitting",
+        "hemp_rope"
+      ],
+      "files": {
+        "glb": "assets/medieval-siege-mantlet/model.glb",
+        "preview": "assets/medieval-siege-mantlet/preview.webp",
+        "fbx": "assets/medieval-siege-mantlet/model.fbx",
+        "concept": "assets/medieval-siege-mantlet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1164040,
+        "model.fbx": 2177180
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein breiter, niedriger hölzerner Wagen mit Satteldach und Seilen, der eher an eine Karre als an einen schmalen mittelalterlichen Schutzschild erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-high-score-pedestal",
+      "name": "Retro Arcade High Score Pedestal",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "Ein futuristisches Sockel-Display mit Neon-Rand, Bildschirmrahmen und Bedienfeld im 80er-Jahre-Arcade-Stil.",
+      "tags": [
+        "arcade",
+        "pedestal",
+        "neon",
+        "display",
+        "retro"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.457,
+        0.499,
+        1.2
+      ],
+      "created": "2026-12-16T00:48:05Z",
+      "method": "trellis",
+      "materials": [
+        "dark_plastic",
+        "neon_pink",
+        "chrome_trim"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-high-score-pedestal/model.glb",
+        "preview": "assets/retro-arcade-high-score-pedestal/preview.webp",
+        "fbx": "assets/retro-arcade-high-score-pedestal/model.fbx",
+        "concept": "assets/retro-arcade-high-score-pedestal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1105748,
+        "model.fbx": 1690332
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob ähnlicher Arcade-Automat mit gebogener Kopfpartie und Neon-Akzenten, dem jedoch der Lüfterausschnitt, getrennte Dual-Monitore, Münzschlitze und Chrom-Eckenschutz fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-bar-stool",
+      "name": "Retro Arcade Bar Stool",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "A low‑poly bar stool with a cylindrical seat, four legs, chrome footrest ring and a simple backrest.",
+      "tags": [
+        "stool",
+        "bar",
+        "retro"
+      ],
+      "tris": 6774,
+      "dims": [
+        0.446,
+        0.448,
+        1.1
+      ],
+      "created": "2026-12-16T00:30:57Z",
+      "method": "trellis",
+      "materials": [
+        "metal_frame",
+        "seat_plastic",
+        "footrest_chrome"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-bar-stool/model.glb",
+        "preview": "assets/retro-arcade-bar-stool/preview.webp",
+        "fbx": "assets/retro-arcade-bar-stool/model.fbx",
+        "concept": "assets/retro-arcade-bar-stool/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 758244,
+        "model.fbx": 1524796
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein schwarzer Barhocker mit braunen, fast geraden Beinen und einer silbernen Leiter-Fussstrebe statt rotem Rahmen und chromem Ring.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-carpenter-mallet",
+      "name": "Medieval Carpenter Mallet",
+      "category": "tools",
+      "style": "medieval",
+      "description": "Ein schwerer Holzhammer mit Metallbändern und Keilbefestigung, typisch für mittelalterlichen Holzbau.",
+      "tags": [
+        "hammer",
+        "woodworking",
+        "medieval",
+        "tool"
+      ],
+      "tris": 2954,
+      "dims": [
+        0.104,
+        0.151,
+        0.4
+      ],
+      "created": "2026-12-16T00:09:47Z",
+      "method": "trellis",
+      "materials": [
+        "oak_wood",
+        "wrought_iron"
+      ],
+      "files": {
+        "glb": "assets/medieval-carpenter-mallet/model.glb",
+        "preview": "assets/medieval-carpenter-mallet/preview.webp",
+        "fbx": "assets/medieval-carpenter-mallet/model.fbx",
+        "concept": "assets/medieval-carpenter-mallet/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 368408,
+        "model.fbx": 1333084
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob T-förmiger Holzhammer mit zu rundem Kopf, geriffeltem Stiel und falsch platzierter Niete, der nur entfernt an die Referenz erinnert.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-delivery-tricycle",
+      "name": "Cartoon Chunky Delivery Tricycle",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein buntes Lieferdreirad mit kastenförmigem Rahmen, drei dicken Rädern, Laderaum, Lenker, Sitz, Pedalen, Glocke und Korb.",
+      "tags": [
+        "tricycle",
+        "delivery",
+        "cartoon",
+        "vehicle"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.711,
+        1.248,
+        1.0
+      ],
+      "created": "2026-12-16T00:05:24Z",
+      "method": "trellis",
+      "materials": [
+        "metal_bright",
+        "rubber_tire",
+        "wood_cargo"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-delivery-tricycle/model.glb",
+        "preview": "assets/cartoon-chunky-delivery-tricycle/preview.webp",
+        "fbx": "assets/cartoon-chunky-delivery-tricycle/model.fbx",
+        "concept": "assets/cartoon-chunky-delivery-tricycle/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132128,
+        "model.fbx": 2012124
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein blaues Lieferdreirad mit schwarzer runder Ladebox statt rechteckiger Holzkiste, fehlenden Holzstreben und dunklen Felgen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-cheese-wheel",
+      "name": "Low-Poly Stylized Cheese Wheel",
+      "category": "food",
+      "style": "low-poly stylized",
+      "description": "Ein runder Käse-Laib mit charakteristischen Löchern, in leuchtendem Gelb, low-poly Stil.",
+      "tags": [
+        "cheese",
+        "wheel",
+        "food"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.2,
+        0.2,
+        0.2
+      ],
+      "created": "2026-12-16T00:02:34Z",
+      "method": "trellis",
+      "materials": [
+        "cheese"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-cheese-wheel/model.glb",
+        "preview": "assets/low-poly-stylized-cheese-wheel/preview.webp",
+        "fbx": "assets/low-poly-stylized-cheese-wheel/model.fbx",
+        "concept": "assets/low-poly-stylized-cheese-wheel/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1074728,
+        "model.fbx": 1608972
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grüner, einfarbiger Würfel mit Löchern statt eines gelben, texturierten Käse-Laibs.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "retro-arcade-pixel-desk",
+      "name": "Retro Arcade Pixel Desk",
+      "category": "furniture",
+      "style": "retro arcade",
+      "description": "Ein pixeliger Schreibtisch mit eingebautem Monitor, Tastatur und Joystick, im Arcade-Look.",
+      "tags": [
+        "desk",
+        "arcade",
+        "retro"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.396,
+        0.39,
+        0.75
+      ],
+      "created": "2026-12-15T23:59:59Z",
+      "method": "trellis",
+      "materials": [
+        "plastic",
+        "neon",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/retro-arcade-pixel-desk/model.glb",
+        "preview": "assets/retro-arcade-pixel-desk/preview.webp",
+        "fbx": "assets/retro-arcade-pixel-desk/model.fbx",
+        "concept": "assets/retro-arcade-pixel-desk/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114520,
+        "model.fbx": 1756076
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob erkennbare Arcade-Konsole mit abgeschrägter Oberkante und cyan Akzenten, aber fehlendem Joystick, fehlenden Vorderfüßen, falschen bunten Tasten und Camo-Muster statt dunklem Kunststoff.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          2
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-treasure-box",
+      "name": "Cute Pastel Treasure Box",
+      "category": "containers",
+      "style": "cute pastel",
+      "description": "Eine kleine pastellfarbene Truhe mit gewölbtem Deckel, goldenen Beschlägen und einem Herz-Schloss.",
+      "tags": [
+        "treasure",
+        "box",
+        "pastel"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.263,
+        0.244,
+        0.2
+      ],
+      "created": "2026-12-15T23:25:45Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "gold"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-treasure-box/model.glb",
+        "preview": "assets/cute-pastel-treasure-box/preview.webp",
+        "fbx": "assets/cute-pastel-treasure-box/model.fbx",
+        "concept": "assets/cute-pastel-treasure-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1114504,
+        "model.fbx": 1752636
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine pastellviolette Schatztruhe mit deutlich zu hohem und stark gewölbtem Deckel, fehlendem Herzschloss sowie zusätzlichen goldenen Bändern und Seitenverzierungen statt der vorgesehenen Zierpunkte.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-iron-brazier",
+      "name": "Medieval Iron Brazier",
+      "category": "props",
+      "style": "medieval",
+      "description": "Ein massiver eiserner Feuerkorb auf drei Beinen, mit dekorativen Ringen und einem herausnehmbaren Grillrost.",
+      "tags": [
+        "brazier",
+        "iron",
+        "medieval"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.993,
+        0.803,
+        0.8
+      ],
+      "created": "2026-12-15T23:21:12Z",
+      "method": "trellis",
+      "materials": [
+        "iron",
+        "grill"
+      ],
+      "files": {
+        "glb": "assets/medieval-iron-brazier/model.glb",
+        "preview": "assets/medieval-iron-brazier/preview.webp",
+        "fbx": "assets/medieval-iron-brazier/model.fbx",
+        "concept": "assets/medieval-iron-brazier/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1105444,
+        "model.fbx": 1831516
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer Feuerkorb mit quadratischem Rost und drei kurzen, fußartigen Beinen statt gespreizten trapezförmigen Beinen; der Korpus ist zu kugelförmig und Nieten fehlen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 4,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cute-pastel-steampunk-goggles",
+      "name": "Cute Pastel Steampunk Goggles",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "Verspielte pastellfarbene Steampunk-Schutzbrille mit runden Gläsern, Zahnradverzierungen und weichen Rahmen.",
+      "tags": [
+        "goggles",
+        "steampunk",
+        "accessory"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.205,
+        0.231,
+        0.08
+      ],
+      "created": "2026-12-15T23:06:25Z",
+      "method": "trellis",
+      "materials": [
+        "frame_plastic",
+        "lens_glass",
+        "gear_metal"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-steampunk-goggles/model.glb",
+        "preview": "assets/cute-pastel-steampunk-goggles/preview.webp",
+        "fbx": "assets/cute-pastel-steampunk-goggles/model.fbx",
+        "concept": "assets/cute-pastel-steampunk-goggles/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1157432,
+        "model.fbx": 2068156
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine pastellige Steampunk-Brille mit zwei runden Gläsern und Zahnrädern, aber das Profil ist zu dick und die Farben weichen von der Referenz ab.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 3,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-handcart",
+      "name": "Cartoon Chunky Handcart",
+      "category": "vehicles",
+      "style": "cartoon chunky",
+      "description": "Ein simpler, klobiger Handkarren mit kastenförmigem Holzaufbau, zwei großen Rädern und einem stabilen Griff.",
+      "tags": [
+        "handcart",
+        "cart",
+        "transport"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.929,
+        0.626,
+        0.7
+      ],
+      "created": "2026-12-15T22:57:48Z",
+      "method": "trellis",
+      "materials": [
+        "wood_body",
+        "metal_wheel",
+        "metal_axle"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-handcart/model.glb",
+        "preview": "assets/cartoon-chunky-handcart/preview.webp",
+        "fbx": "assets/cartoon-chunky-handcart/model.fbx",
+        "concept": "assets/cartoon-chunky-handcart/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1142284,
+        "model.fbx": 1953532
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein holzener Karren mit vier Speichenrädern und kurzen Bügelgriffen statt der langen gebogenen Griffe und massiven Räder der Referenz.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          4,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-ion-thruster",
+      "name": "Sci-Fi Hard Surface Ion Thruster",
+      "category": "sci-fi",
+      "style": "sci-fi hard surface",
+      "description": "Ein kompakter Ionen-Triebwerk mit zylindrischem Gehäuse, konischem Düsenauslass, magnetischen Spulenringen und Montageflansch.",
+      "tags": [
+        "thruster",
+        "propulsion",
+        "engine"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.919,
+        1.25,
+        0.8
+      ],
+      "created": "2026-12-15T22:57:47Z",
+      "method": "trellis",
+      "materials": [
+        "titanium_alloy",
+        "plasma_nozzle",
+        "ceramic_insulator"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-ion-thruster/model.glb",
+        "preview": "assets/sci-fi-hard-surface-ion-thruster/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-ion-thruster/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-ion-thruster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1156940,
+        "model.fbx": 2103356
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob erkennbarer Sci-Fi-Ion-Triebwerk mit Heckflansch und vorderem Stachel, aber mit zu kurzen Proportionen und fehlenden Kleindetails wie Seitenklappe und Standfüßen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          1
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cartoon-chunky-burger-stack",
+      "name": "Cartoon Chunky Burger Stack",
+      "category": "food",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter Burger aus klaren geometrischen Schichten: Brötchen, Patty, Käse, Salat, Tomate, Zwiebelring, Gurke und Sesamkörner.",
+      "tags": [
+        "burger",
+        "cartoon",
+        "food",
+        "stack"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.307,
+        0.309,
+        0.3
+      ],
+      "created": "2026-12-15T22:53:40Z",
+      "method": "trellis",
+      "materials": [
+        "bread",
+        "meat",
+        "toppings"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-burger-stack/model.glb",
+        "preview": "assets/cartoon-chunky-burger-stack/preview.webp",
+        "fbx": "assets/cartoon-chunky-burger-stack/model.fbx",
+        "concept": "assets/cartoon-chunky-burger-stack/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1143600,
+        "model.fbx": 1945148
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein realistischer brauner Burger statt des bunten cartoonhaften Referenzburgers, zu flach und ohne charakteristische Übertreibungen.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "low-poly-stylized-market-stall",
+      "name": "Low-Poly Stylized Market Stall",
+      "category": "architecture",
+      "style": "low-poly stylized",
+      "description": "Ein einfacher Marktstand mit Holzplattform, pyramidenförmigem Dach, Stützpfeilern, Theke, Markise, Kisten, Schild und Laterne.",
+      "tags": [
+        "market",
+        "stall",
+        "low-poly",
+        "architecture"
+      ],
+      "tris": 9999,
+      "dims": [
+        2.691,
+        1.77,
+        3.0
+      ],
+      "created": "2026-12-15T22:48:48Z",
+      "method": "trellis",
+      "materials": [
+        "wood_light",
+        "canvas",
+        "metal_roof"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-market-stall/model.glb",
+        "preview": "assets/low-poly-stylized-market-stall/preview.webp",
+        "fbx": "assets/low-poly-stylized-market-stall/model.fbx",
+        "concept": "assets/low-poly-stylized-market-stall/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102000,
+        "model.fbx": 1726972
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrig-poly Marktstand mit braunem Holzgerüst, mehrfarbigem geneigtem Dach und farbigem Thekenkasten, der die Grundidee erahnen lässt, aber in Dachform, Proportionen und Farbgebung deutlich von d",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "fantasy-bell-tower",
+      "name": "Fantasy Bell Tower",
+      "category": "architecture",
+      "style": "hand-painted fantasy",
+      "description": "Ein schlanker, handbemalter Glockenturm mit quadratischem Grundriss, Spitzdach und einer hängenden Glocke. Besteht aus Boxen, Zylindern, Kegeln und einem Torus.",
+      "tags": [
+        "architecture",
+        "bell-tower",
+        "fantasy",
+        "hand-painted"
+      ],
+      "tris": 7826,
+      "dims": [
+        5.98,
+        3.763,
+        8.0
+      ],
+      "created": "2026-12-15T22:47:35Z",
+      "method": "trellis",
+      "materials": [
+        "stone_wall",
+        "wood_beam",
+        "bronze_bell"
+      ],
+      "files": {
+        "glb": "assets/fantasy-bell-tower/model.glb",
+        "preview": "assets/fantasy-bell-tower/preview.webp",
+        "fbx": "assets/fantasy-bell-tower/model.fbx",
+        "concept": "assets/fantasy-bell-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 876900,
+        "model.fbx": 1596764
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein grob erkennbarer Fantasy-Glockenturm mit falsch gefärbtem Dach und vereinfachtem Stein-Sockel.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          4
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 6,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "hand-painted-fantasy-candle-chandelier",
+      "name": "Hand-painted Fantasy Candle Chandelier",
+      "category": "decoration",
+      "style": "hand-painted fantasy",
+      "description": "Ein handbemalter Kronleuchter aus dunklem Holz, Eisengestell, WachsKerzen und dekorativen Perlen, der an einer Kettenaufhängung hängt.",
+      "tags": [
+        "chandelier",
+        "candle",
+        "fantasy",
+        "hand-painted"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.085,
+        1.084,
+        1.2
+      ],
+      "created": "2026-12-15T22:43:20Z",
+      "method": "trellis",
+      "materials": [
+        "wood_dark",
+        "metal_iron",
+        "wax"
+      ],
+      "files": {
+        "glb": "assets/hand-painted-fantasy-candle-chandelier/model.glb",
+        "preview": "assets/hand-painted-fantasy-candle-chandelier/preview.webp",
+        "fbx": "assets/hand-painted-fantasy-candle-chandelier/model.fbx",
+        "concept": "assets/hand-painted-fantasy-candle-chandelier/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1164664,
+        "model.fbx": 2076460
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbarer Kronleuchter mit zentraler Achse, mehreren Armen, Kerzen und Spitzen, aber ohne die charakteristischen geschwungenen Rankenarme und die Kettenaufhängung der Referenz.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          3
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 6,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-flanged-mace",
+      "name": "Medieval Flanged Mace",
+      "category": "weapons",
+      "style": "medieval",
+      "description": "Ein einhändiger Streitkolben mit einem zylindrischen Griff, einem kugelförmigen Kopf und acht metallenen Flanken. Alles aus Boxen, Zylindern, Kegeln und einer Kugel zusammengesetzt.",
+      "tags": [
+        "weapon",
+        "mace",
+        "flanged",
+        "medieval"
+      ],
+      "tris": 4826,
+      "dims": [
+        0.368,
+        0.362,
+        0.9
+      ],
+      "created": "2026-12-15T22:41:52Z",
+      "method": "trellis",
+      "materials": [
+        "steel",
+        "leather_grip",
+        "iron_spike"
+      ],
+      "files": {
+        "glb": "assets/medieval-flanged-mace/model.glb",
+        "preview": "assets/medieval-flanged-mace/preview.webp",
+        "fbx": "assets/medieval-flanged-mace/model.fbx",
+        "concept": "assets/medieval-flanged-mace/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 594604,
+        "model.fbx": 1699868
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein stacheliger Morgenstern mit zu großem Kopf und fehlenden Flanschen, der nur grob an eine Medieval Flanged Mace erinnert.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "fantasy-prism-crystal-cluster",
+      "name": "Fantasy Prism Crystal Cluster",
+      "category": "nature",
+      "style": "hand-painted fantasy",
+      "description": "Eine Gruppe facettierter Kristallprismen auf einem steinernen Sockel, handbemalt mit leuchtenden Farbkanten. Besteht aus Prismen, Pyramiden, Kegeln und einer Box als Basis.",
+      "tags": [
+        "nature",
+        "crystal",
+        "prism",
+        "fantasy"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.173,
+        1.179,
+        1.5
+      ],
+      "created": "2026-12-15T22:26:49Z",
+      "method": "trellis",
+      "materials": [
+        "faceted_crystal",
+        "stone_base"
+      ],
+      "files": {
+        "glb": "assets/fantasy-prism-crystal-cluster/model.glb",
+        "preview": "assets/fantasy-prism-crystal-cluster/preview.webp",
+        "fbx": "assets/fantasy-prism-crystal-cluster/model.fbx",
+        "concept": "assets/fantasy-prism-crystal-cluster/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1140832,
+        "model.fbx": 1882124
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein kompakter, bunter Kristallcluster auf einem pinken Sockel, der grob an die Referenz erinnert, aber in Form, Farbe und Proportionen stark abweicht.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "post-apocalyptic-armored-tow-truck",
+      "name": "Post-Apocalyptic Armored Tow Truck",
+      "category": "vehicles",
+      "style": "post-apocalyptic",
+      "description": "Ein schwerer, rostiger Abschleppwagen mit kastenförmigem Fahrerhaus, Ladefläche und verstärkter Front. Alle Teile sind aus einfachen Boxen, Zylindern und Kegeln gebaut.",
+      "tags": [
+        "vehicle",
+        "tow-truck",
+        "scrap",
+        "hard-surface"
+      ],
+      "tris": 10000,
+      "dims": [
+        2.388,
+        5.799,
+        2.8
+      ],
+      "created": "2026-12-15T22:16:55Z",
+      "method": "trellis",
+      "materials": [
+        "rusty_metal",
+        "rubber_tire",
+        "cracked_glass"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-armored-tow-truck/model.glb",
+        "preview": "assets/post-apocalyptic-armored-tow-truck/preview.webp",
+        "fbx": "assets/post-apocalyptic-armored-tow-truck/model.fbx",
+        "concept": "assets/post-apocalyptic-armored-tow-truck/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1136888,
+        "model.fbx": 2019932
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer, blockiger Abschleppwagen mit Kranausleger, der die grobe Form trifft, aber an Proportionen, Details und Rosttextur mangelt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-award-pedestal",
+      "name": "Low-Poly Stylized Award Pedestal",
+      "category": "decoration",
+      "style": "low-poly stylized",
+      "description": "Ein dreistufiges Siegertreppchen mit Podest, Säule, Trophäe und Beleuchtung, im Low-Poly-Look.",
+      "tags": [
+        "low-poly",
+        "pedestal",
+        "award",
+        "decoration"
+      ],
+      "tris": 7458,
+      "dims": [
+        1.015,
+        1.014,
+        2.5
+      ],
+      "created": "2026-12-15T22:13:19Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "metal",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-award-pedestal/model.glb",
+        "preview": "assets/low-poly-stylized-award-pedestal/preview.webp",
+        "fbx": "assets/low-poly-stylized-award-pedestal/model.fbx",
+        "concept": "assets/low-poly-stylized-award-pedestal/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 814052,
+        "model.fbx": 1532412
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein viel zu hohes und schmales Siegertreppchen mit Pokal in falschen, zu dunklen Farben.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 4,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "low-poly-stylized-geothermal-vent",
+      "name": "Low-Poly Stylized Geothermal Vent",
+      "category": "nature",
+      "style": "low-poly stylized",
+      "description": "Ein geothermischer Schlot mit Dampfaustritt, Rohrleitung, Steuerkasten und Wartungsplattform, als Naturphänomen stilisiert.",
+      "tags": [
+        "low-poly",
+        "geothermal",
+        "vent",
+        "nature"
+      ],
+      "tris": 9999,
+      "dims": [
+        4.116,
+        4.135,
+        4.0
+      ],
+      "created": "2026-12-15T22:07:17Z",
+      "method": "trellis",
+      "materials": [
+        "rock",
+        "metal",
+        "steam"
+      ],
+      "files": {
+        "glb": "assets/low-poly-stylized-geothermal-vent/model.glb",
+        "preview": "assets/low-poly-stylized-geothermal-vent/preview.webp",
+        "fbx": "assets/low-poly-stylized-geothermal-vent/model.fbx",
+        "concept": "assets/low-poly-stylized-geothermal-vent/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1125716,
+        "model.fbx": 1917324
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein niedrig-polygoner Geothermal Vent mit Felsbasis und zentralem Rohr, dem jedoch die Leiter, der rechte Kasten, Verbindungsrohre und der richtige Dampf fehlen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 4,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "pastel-bento-box",
+      "name": "Pastel Bento Box",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Eine niedliche, quadratische Bento-Box in Pastellfarben mit Unterteilungen, Reis, Lachs, Ei und Brokkoli.",
+      "tags": [
+        "food",
+        "japanese",
+        "lunch",
+        "cute",
+        "plastic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.215,
+        0.215,
+        0.06
+      ],
+      "created": "2026-12-15T21:59:31Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_plastic",
+        "white_rice",
+        "food_assortment"
+      ],
+      "files": {
+        "glb": "assets/pastel-bento-box/model.glb",
+        "preview": "assets/pastel-bento-box/preview.webp",
+        "fbx": "assets/pastel-bento-box/model.fbx",
+        "concept": "assets/pastel-bento-box/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1132792,
+        "model.fbx": 1845948
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Eine pastellrosa Bento-Box mit Deckel und Lebensmitteln, die grob der Referenz entspricht, aber feine Details wie das Reisgesicht und die Deckel-Griffmulde fehlen und die Proportionen leicht abweichen",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "rusted-jerrycan",
+      "name": "Rusted Jerrycan",
+      "category": "containers",
+      "style": "post-apocalyptic",
+      "description": "Ein verbeulter, rostiger Metallkanister mit Tragegriff, Ausgussrohr und Schraubverschluss für Wasser oder Kraftstoff.",
+      "tags": [
+        "wasteland",
+        "fuel",
+        "water",
+        "metal",
+        "rust"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.373,
+        0.302,
+        0.45
+      ],
+      "created": "2026-12-15T21:59:24Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "rubber_seal",
+        "bare_metal"
+      ],
+      "files": {
+        "glb": "assets/rusted-jerrycan/model.glb",
+        "preview": "assets/rusted-jerrycan/preview.webp",
+        "fbx": "assets/rusted-jerrycan/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1141612,
+        "model.fbx": 1956028
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein weißer, verbeulter Metallkanister mit rostigen Flecken, Tragegriff und Verschluss auf der Oberseite, gesehen aus vier Ansichten.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          7
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 7,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "sci-fi-hard-surface-cargo-bay-door",
+      "name": "Sci-Fi Hard Surface Cargo Bay Door",
+      "category": "architecture",
+      "style": "sci-fi hard surface",
+      "description": "Ein massives, mechanisches Frachttor für Raumschiffe, bestehend aus verschiebbaren Paneelen, Hydraulikzylindern und einem Kontrollmodul.",
+      "tags": [
+        "sci-fi",
+        "door",
+        "cargo",
+        "hard-surface"
+      ],
+      "tris": 9999,
+      "dims": [
+        3.156,
+        1.764,
+        3.0
+      ],
+      "created": "2026-12-15T21:53:37Z",
+      "method": "trellis",
+      "materials": [
+        "frame_metal",
+        "panel_metal",
+        "accent_lights"
+      ],
+      "files": {
+        "glb": "assets/sci-fi-hard-surface-cargo-bay-door/model.glb",
+        "preview": "assets/sci-fi-hard-surface-cargo-bay-door/preview.webp",
+        "fbx": "assets/sci-fi-hard-surface-cargo-bay-door/model.fbx",
+        "concept": "assets/sci-fi-hard-surface-cargo-bay-door/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1136800,
+        "model.fbx": 1866188
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein grob erkennbares Sci-Fi-Frachttor, dem jedoch die massiven Eckverstärkungen, Lüftungsgitter, Klemmverschlüsse, das rote Oberchild und die inneren Warnleuchten fehlen, wobei die Tiefe stark reduzie",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          5,
+          4
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-blacksmith-anvil",
+      "name": "Medieval Blacksmith Anvil",
+      "category": "tools",
+      "style": "medieval",
+      "description": "Ein massiver Schmiedeamboss aus Gusseisen mit charakteristischem Horn, Ambossbahn, Hardy- und Pritchell-Loch sowie einem stabilen Vierfußständer. Unverzichtbar für jede Schmiede.",
+      "tags": [
+        "anvil",
+        "blacksmith",
+        "medieval",
+        "tool",
+        "iron"
+      ],
+      "tris": 4208,
+      "dims": [
+        1.457,
+        0.473,
+        0.45
+      ],
+      "created": "2026-12-15T21:43:07Z",
+      "method": "trellis",
+      "materials": [
+        "cast_iron",
+        "tool_steel_face"
+      ],
+      "files": {
+        "glb": "assets/medieval-blacksmith-anvil/model.glb",
+        "preview": "assets/medieval-blacksmith-anvil/preview.webp",
+        "fbx": "assets/medieval-blacksmith-anvil/model.fbx",
+        "concept": "assets/medieval-blacksmith-anvil/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 502372,
+        "model.fbx": 1541020
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein dunkelgrauer Amboss mit Horn und zwei Löchern, doch der Standfuß fehlt als vier separate Beine und das Horn ist zu kurz und stumpf.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-royal-throne",
+      "name": "Cartoon Chunky Royal Throne",
+      "category": "furniture",
+      "style": "cartoon chunky",
+      "description": "Ein überdimensionierter, klobiger Thron mit hohen Lehnen, Armlehnen und stilisierten Verzierungen, ganz im Cartoon-Look.",
+      "tags": [
+        "cartoon",
+        "chunky",
+        "throne",
+        "furniture"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.795,
+        1.997,
+        2.0
+      ],
+      "created": "2026-12-15T21:34:25Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "velvet",
+        "gold"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-royal-throne/model.glb",
+        "preview": "assets/cartoon-chunky-royal-throne/preview.webp",
+        "fbx": "assets/cartoon-chunky-royal-throne/model.fbx",
+        "concept": "assets/cartoon-chunky-royal-throne/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1137180,
+        "model.fbx": 1946620
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein klobiger Thron mit hoher Rückenlehne und goldenen Akzenten, aber die Proportionen wirken gestreckt und einige Details wie die Eckkugeln sind falsch gefärbt.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          7,
+          4
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "cute-pastel-cat-ear-headband",
+      "name": "Cute Pastel Cat Ear Headband",
+      "category": "characters-accessories",
+      "style": "cute pastel",
+      "description": "A soft pastel headband with two triangular cat ears, a tiny bow, and a subtle glitter finish.",
+      "tags": [
+        "headband",
+        "cat-ears",
+        "accessory",
+        "pastel"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.103,
+        0.116,
+        0.15
+      ],
+      "created": "2026-12-15T21:17:50Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_fabric",
+        "glitter",
+        "bow_fabric"
+      ],
+      "files": {
+        "glb": "assets/cute-pastel-cat-ear-headband/model.glb",
+        "preview": "assets/cute-pastel-cat-ear-headband/preview.webp",
+        "fbx": "assets/cute-pastel-cat-ear-headband/model.fbx"
+      },
+      "bytes": {
+        "model.glb": 1117168,
+        "model.fbx": 1869628
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein pastellfarbenes Low-Poly-Katzenohren-Headband, das jedoch eher wie eine geschlossene Kapuze mit Schleife wirkt als wie ein schmales Stirnband.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "source": "trellis",
+        "candidates": 4,
+        "scores": [
+          6,
+          3
+        ],
+        "criteria": {
+          "silhouette": 7,
+          "teile": 7,
+          "proportionen": 5,
+          "details": 6
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "pastel-pie-slice-stand",
+      "name": "Pastel Pie Slice Stand",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein pastellfarbener Präsentationsständer hält drei dreieckige Kuchenstücke, jedes mit glänzendem Überzug.",
+      "tags": [
+        "food",
+        "display",
+        "pastel"
+      ],
+      "tris": 9999,
+      "dims": [
+        2.493,
+        2.494,
+        0.8
+      ],
+      "created": "2026-12-15T16:22:37Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "glaze"
+      ],
+      "files": {
+        "glb": "assets/pastel-pie-slice-stand/model.glb",
+        "preview": "assets/pastel-pie-slice-stand/preview.webp",
+        "fbx": "assets/pastel-pie-slice-stand/model.fbx",
+        "concept": "assets/pastel-pie-slice-stand/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1092256,
+        "model.fbx": 1721260
+      },
+      "review": null
+    },
+    {
+      "id": "scrap-metal-rock-formation",
+      "name": "Scrap Metal Rock Formation",
+      "category": "nature",
+      "style": "post-apocalyptic",
+      "description": "Eine postapokalyptische Felsformation aus rostigen Metallplatten, Rohren, verwittertem Stein und Moosflecken.",
+      "tags": [
+        "scrap",
+        "rock",
+        "formation",
+        "post-apocalyptic"
+      ],
+      "tris": 10000,
+      "dims": [
+        1.615,
+        1.537,
+        1.8
+      ],
+      "created": "2026-12-15T16:21:36Z",
+      "method": "trellis",
+      "materials": [
+        "rusted_metal",
+        "rock",
+        "moss"
+      ],
+      "files": {
+        "glb": "assets/scrap-metal-rock-formation/model.glb",
+        "preview": "assets/scrap-metal-rock-formation/preview.webp",
+        "fbx": "assets/scrap-metal-rock-formation/model.fbx",
+        "concept": "assets/scrap-metal-rock-formation/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1147504,
+        "model.fbx": 2065740
+      },
+      "review": null
+    },
+    {
+      "id": "arcade-token-dispenser",
+      "name": "Arcade Token Dispenser",
+      "category": "props",
+      "style": "retro arcade",
+      "description": "Ein klassischer Arcade-Token-Automat mit metallischem Gehäuse, roten Kunststoffknöpfen und einem Glas-Münzeinwurf.",
+      "tags": [
+        "arcade",
+        "token",
+        "dispenser",
+        "retro"
+      ],
+      "tris": 5427,
+      "dims": [
+        0.138,
+        0.137,
+        0.5
+      ],
+      "created": "2026-12-15T16:12:53Z",
+      "method": "trellis",
+      "materials": [
+        "chrome",
+        "red_plastic",
+        "glass"
+      ],
+      "files": {
+        "glb": "assets/arcade-token-dispenser/model.glb",
+        "preview": "assets/arcade-token-dispenser/preview.webp",
+        "fbx": "assets/arcade-token-dispenser/model.fbx",
+        "concept": "assets/arcade-token-dispenser/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 642624,
+        "model.fbx": 1569484
+      },
+      "review": null
+    },
+    {
+      "id": "post-apocalyptic-utility-belt",
+      "name": "Post-Apocalyptic Utility Belt",
+      "category": "characters-accessories",
+      "style": "post-apocalyptic",
+      "description": "Ein abgenutzter Utility-Gürtel aus Leder mit Metallschnalle, Canvas-Beuteln, Trinkflasche und Werkzeugschlaufen für Überlebensausrüstung.",
+      "tags": [
+        "belt",
+        "utility",
+        "post-apocalyptic"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.295,
+        0.175,
+        0.2
+      ],
+      "created": "2026-12-15T15:38:01Z",
+      "method": "trellis",
+      "materials": [
+        "leather",
+        "metal",
+        "canvas"
+      ],
+      "files": {
+        "glb": "assets/post-apocalyptic-utility-belt/model.glb",
+        "preview": "assets/post-apocalyptic-utility-belt/preview.webp",
+        "fbx": "assets/post-apocalyptic-utility-belt/model.fbx",
+        "concept": "assets/post-apocalyptic-utility-belt/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1115408,
+        "model.fbx": 1864988
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Ein blockiger Low-Poly-Utility-Gürtel mit drei Taschen und Riemen, der die grobe Silhouette erahnen lässt, aber feine Details und abgenutzte Oberflächen vermissen lässt.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 5,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 6,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "medieval-gatehouse",
+      "name": "Medieval Gatehouse",
+      "category": "architecture",
+      "style": "medieval",
+      "description": "A sturdy stone gatehouse with twin towers, a wooden portcullis, and a flag‑topped battlement.",
+      "tags": [
+        "gatehouse",
+        "stone",
+        "medieval",
+        "fortification"
+      ],
+      "tris": 10000,
+      "dims": [
+        7.271,
+        2.659,
+        6.0
+      ],
+      "created": "2026-12-15T13:03:58Z",
+      "method": "trellis",
+      "materials": [
+        "stone",
+        "wood",
+        "metal"
+      ],
+      "files": {
+        "glb": "assets/medieval-gatehouse/model.glb",
+        "preview": "assets/medieval-gatehouse/preview.webp",
+        "fbx": "assets/medieval-gatehouse/model.fbx",
+        "concept": "assets/medieval-gatehouse/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1187160,
+        "model.fbx": 2217036
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Das Modell zeigt ein Low-Poly-Torhaus mit zwei Türmen und Zinnen, aber in einheitlichem Braun statt Stein, ohne Fahne und mit eckigen statt runden Türmen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          3,
+          5
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 5,
+          "proportionen": 5,
+          "details": 3
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "cartoon-chunky-treasure-chest",
+      "name": "Cartoon Chunky Treasure Chest",
+      "category": "containers",
+      "style": "cartoon chunky",
+      "description": "A bulky cartoon treasure chest with a rounded lid, thick iron bands, a big lock, and gold coin spill.",
+      "tags": [
+        "treasure-chest",
+        "cartoon",
+        "container",
+        "loot"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.374,
+        0.505,
+        0.4
+      ],
+      "created": "2026-12-15T11:12:59Z",
+      "method": "trellis",
+      "materials": [
+        "wood",
+        "iron",
+        "gold"
+      ],
+      "files": {
+        "glb": "assets/cartoon-chunky-treasure-chest/model.glb",
+        "preview": "assets/cartoon-chunky-treasure-chest/preview.webp",
+        "fbx": "assets/cartoon-chunky-treasure-chest/model.fbx",
+        "concept": "assets/cartoon-chunky-treasure-chest/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1127264,
+        "model.fbx": 1821020
+      },
+      "review": {
+        "score": 5,
+        "looks_like": "Eine grob ähnliche Truhe mit gewölbtem Deckel, aber mit falschen Deckelbändern, zentralem Schloss statt rechtsseitigem, fehlenden Münzen und zu dunklen Metallteilen.",
+        "passes": 2,
+        "chosen_pass": 2,
+        "source": "trellis",
+        "candidates": 2,
+        "scores": [
+          5,
+          5
+        ],
+        "criteria": {
+          "silhouette": 5,
+          "teile": 4,
+          "proportionen": 5,
+          "details": 4
+        },
+        "draft": true
+      }
+    },
+    {
+      "id": "pastel-cupcake-tower",
+      "name": "Pastel Cupcake Tower",
+      "category": "food",
+      "style": "cute pastel",
+      "description": "Ein niedlicher pastellfarbener Cupcake-Turm aus drei gestapelten Cupcakes mit rosa Frosting und bunten Streuseln.",
+      "tags": [
+        "cupcake",
+        "tower",
+        "pastel",
+        "food"
+      ],
+      "tris": 9999,
+      "dims": [
+        0.522,
+        0.521,
+        0.6
+      ],
+      "created": "2026-12-13T03:10:55Z",
+      "method": "trellis",
+      "materials": [
+        "cake",
+        "frosting",
+        "sprinkles"
+      ],
+      "files": {
+        "glb": "assets/pastel-cupcake-tower/model.glb",
+        "preview": "assets/pastel-cupcake-tower/preview.webp",
+        "fbx": "assets/pastel-cupcake-tower/model.fbx",
+        "concept": "assets/pastel-cupcake-tower/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1117860,
+        "model.fbx": 1849580
+      },
+      "review": {
+        "score": 6,
+        "looks_like": "Ein zweistufiger Cupcake-Turm mit rosa Frosting und Streuseln, aber die Förmchen sind glatt und einfarbig lila statt geriffelt und mehrfarbig gestreift.",
+        "passes": 1,
+        "chosen_pass": 1,
+        "scores": [
+          6
+        ],
+        "criteria": {
+          "silhouette": 6,
+          "teile": 7,
+          "proportionen": 6,
+          "details": 5
+        },
+        "draft": false
+      }
+    },
+    {
+      "id": "glowing-crystal-geode",
+      "name": "Glowing Crystal Geode",
+      "category": "decoration",
+      "style": "cute pastel",
+      "description": "Ein kleiner, pastellfarbener Geode mit inneren Kristallen, die sanft leuchten.",
+      "tags": [
+        "geode",
+        "crystal",
+        "glow"
+      ],
+      "tris": 10000,
+      "dims": [
+        0.282,
+        0.284,
+        0.3
+      ],
+      "created": "2026-12-13T00:56:48Z",
+      "method": "trellis",
+      "materials": [
+        "rock_shell",
+        "crystal_core"
+      ],
+      "files": {
+        "glb": "assets/glowing-crystal-geode/model.glb",
+        "preview": "assets/glowing-crystal-geode/preview.webp",
+        "fbx": "assets/glowing-crystal-geode/model.fbx",
+        "concept": "assets/glowing-crystal-geode/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 1102656,
+        "model.fbx": 1755276
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedlicher, pastellfarbener Geode auf einer Basis mit einer Oeffnung und Kristallspitzen, der das Konzept grob erfasst.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          6
+        ]
+      }
+    },
+    {
+      "id": "pastel-magic-staff",
+      "name": "Pastel Magic Staff",
+      "category": "weapons",
+      "style": "cute pastel",
+      "description": "Ein schlanker pastellfarbener Stab mit leuchtendem Kristallkopf und weichem Stoffumwickelt.",
+      "tags": [
+        "staff",
+        "magic",
+        "pastel"
+      ],
+      "tris": 2664,
+      "dims": [
+        0.659,
+        0.744,
+        2.0
+      ],
+      "created": "2026-12-13T00:26:03Z",
+      "method": "trellis",
+      "materials": [
+        "pastel_wood",
+        "crystal",
+        "fabric"
+      ],
+      "files": {
+        "glb": "assets/pastel-magic-staff/model.glb",
+        "preview": "assets/pastel-magic-staff/preview.webp",
+        "fbx": "assets/pastel-magic-staff/model.fbx",
+        "concept": "assets/pastel-magic-staff/concept.webp"
+      },
+      "bytes": {
+        "model.glb": 347104,
+        "model.fbx": 1457452
+      },
+      "review": {
+        "score": 7,
+        "looks_like": "Ein niedlicher pastellrosa Zauberstab mit Kristallkopf, Stoffgriff und Spitze, der dem Konzept entspricht, aber der Kristall die falsche Farbe hat.",
+        "passes": 2,
+        "chosen_pass": 1,
+        "scores": [
+          7,
+          3
+        ]
+      }
+    }
+  ]
+}
