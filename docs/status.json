@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-16T22:44:16Z",
-  "pending": 2,
-  "failed": 31,
-  "today": 17,
+  "updated": "2026-12-17T03:22:56Z",
+  "pending": 0,
+  "failed": 33,
+  "today": 0,
   "cap": 192,
   "trellis": {
     "state": "ok",
     "affected": 0
   },
   "ai_today": {
-    "flo": 17,
-    "trixie": 17,
-    "vera": 76,
-    "ida": 2
+    "flo": 0,
+    "trixie": 0,
+    "vera": 0,
+    "ida": 0
   },
   "total": 47,
   "recent": [
